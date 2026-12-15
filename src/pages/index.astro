@@ -158,6 +158,7 @@ const panelData = filaments.map((f) => ({
     position: sticky; top: 57px; z-index: 50;
   }
   .filter-bar { display: flex; gap: 0.4rem; overflow-x: auto; align-items: center; scrollbar-width: none; }
+  @media not (any-pointer: coarse) { .filter-bar { flex-wrap: wrap; } }
   .filter-bar::-webkit-scrollbar { display: none; }
   .filter-tag {
     padding: 0.35rem 0.85rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
